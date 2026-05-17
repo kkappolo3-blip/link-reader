@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { Database, FileDown, Settings2, Shield, Sparkles, Users } from "lucide-react";
+import { Database, FileDown, Settings2, Sparkles, Users } from "lucide-react";
+import logoBinmas from "@/assets/logo-binmas.png";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
@@ -70,8 +71,8 @@ function HomePage() {
         <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:24px_24px]" />
         <div className="relative mx-auto max-w-7xl px-6 py-10 md:py-14">
           <div className="flex items-center gap-4 text-korps-foreground">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 backdrop-blur ring-1 ring-white/20">
-              <Shield className="h-7 w-7" />
+            <div className="flex h-20 w-20 md:h-24 md:w-24 items-center justify-center rounded-2xl bg-white/95 backdrop-blur ring-1 ring-white/30 shadow-lg p-1.5 shrink-0">
+              <img src={logoBinmas} alt="Logo Binmas Presisi" className="h-full w-full object-contain" />
             </div>
             <div>
               <div className="text-xs font-semibold tracking-[0.2em] text-white/70 uppercase">
